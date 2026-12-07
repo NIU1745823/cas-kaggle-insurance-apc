@@ -28,5 +28,3 @@ python -m jupyter notebook insurance_apc.ipynb
 ```
 
 Executeu totes les cel·les en ordre. A Colab, obriu el notebook i pugeu `insurance.csv` al directori de treball. La llavor és 42.
-
-**Ús d'IA.** S'ha utilitzat OpenAI Codex per preparar el codi, les explicacions i les comprovacions de la versió de seguiment, i per ampliar i verificar l’exploració de les dades.
